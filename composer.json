@@ -1,7 +1,9 @@
 {
   "name": "doldenroller/kirby-translation-status",
   "description": "Show all available translations of a page and if they are finished.",
+  "license": "MIT",
   "type": "kirby-plugin",
+  "version": "4.0.0",
   "authors": [
     {
       "name": "Doldenroller",
