@@ -11,7 +11,7 @@
 
       <k-box v-if="template && templateName" :theme="'translation-head'">
         <k-text>
-          <p><strong>Template:</strong> <k-icon :type="templateName.icon" color="gray-800" class="k-info-icon"></k-icon> {{ templateName.name }}</p>
+          <p><strong>Template:</strong> <span><k-icon :type="templateName.icon" color="gray-800" class="k-info-icon"></k-icon>&nbsp;{{ templateName.name }}</span></p>
         </k-text>
       </k-box>
 
