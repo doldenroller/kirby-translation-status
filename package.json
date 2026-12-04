@@ -1,7 +1,7 @@
 {
   "scripts": {
-    "dev": "npx -y kirbyup@next src/index.js --watch",
-    "serve": "npx -y kirbyup@next serve src/index.js",
-    "build": "npx -y kirbyup@next src/index.js"
+    "dev": "npx -y kirbyup src/index.js --watch",
+    "serve": "npx -y kirbyup serve src/index.js",
+    "build": "npx -y kirbyup src/index.js"
   }
 }
